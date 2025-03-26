@@ -9,5 +9,5 @@ Isso tudo em **negrito, será que funciona?**
 
 **Isso tudo em negrito,** será que funciona?
 
-Isso _tudo em ne_gr_ito, será_ que funciona?
+Isso _tudo sublinhado, será_ que funciona?
 
