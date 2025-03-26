@@ -11,3 +11,18 @@ Isso tudo em **negrito, será que funciona?**
 
 Isso _tudo sublinhado, será_ que funciona?
 
+`Código`
+* sdfsd
+* sdfsdsfd
+* ddsfdfdfs
+
+***
+
+1. dfdsfsdfdsfdf
+1. dffsddsgfd
+1. vcxvbvcxvbcv
+
+> dsfsdfdsfdsf
+> sdfsdfdsfsdfsdfd
+
+
